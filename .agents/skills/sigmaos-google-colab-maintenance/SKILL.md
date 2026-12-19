@@ -1,6 +1,6 @@
 ---
 name: sigmaos-google-colab-maintenance
-description: Maintain SigmaOS-google-colab (system): Colab-compatible cloud notebook runtime bridge for SigmaOS
+description: "Maintain SigmaOS-google-colab (system): Colab-compatible cloud notebook runtime bridge for SigmaOS"
 ---
 
 # SigmaOS-google-colab Maintenance & Parity Skill
