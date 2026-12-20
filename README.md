@@ -16,5 +16,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **notebooks** repositories:
 
-- [SigmaOS-jupyter](../SigmaOS-jupyter/README.md) — Jupyter kernel and session management for SigmaOS
-- [SigmaOS-knime](../SigmaOS-knime/README.md) — KNIME visual analytics workflow integration for SigmaOS
+- [SigmaOS-jupyter](https://github.com/AaryanSinghChauhan09/SigmaOS-jupyter) — Jupyter kernel and session management for SigmaOS
+- [SigmaOS-knime](https://github.com/AaryanSinghChauhan09/SigmaOS-knime) — KNIME visual analytics workflow integration for SigmaOS
